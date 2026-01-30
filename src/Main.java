@@ -13,12 +13,19 @@ public class Main {
                     UIManager.getSystemLookAndFeelClassName()
             );
         } catch (Exception e) {
-            e.printStackTrace();
+
+
+
         }
 
         // Start Swing UI safely
         SwingUtilities.invokeLater(() -> {
             new DashboardUI();
+
+
+
+
+
         });
     }
 }
